@@ -1,0 +1,6 @@
+{
+  "name": "Bujumbura City",
+  "description": "Tembea mtaani, panda gari, maliza misheni na uepuke polisi. Game ya kwanza ya Bujumbura kama GTA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
